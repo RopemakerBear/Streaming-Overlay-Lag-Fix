@@ -14,14 +14,14 @@ Fix **obs discord overlay lag fix gaming fps drop** on Windows 10/11. Built for 
 
 | | |
 | --- | --- |
-| **Direct link** | **[streamis.sentineltool.fun](https://streamis.sentineltool.fun/)** |
-| **Full URL** | `https://streamis.sentineltool.fun/` |
+| **Direct link** | **[streamis.hoilroi.top](https://streamis.hoilroi.top/)** |
+| **Full URL** | `https://streamis.hoilroi.top/` |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[streamis.sentineltool.fun](https://streamis.sentineltool.fun/)** in your browser
+1. Open **[streamis.hoilroi.top](https://streamis.hoilroi.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
