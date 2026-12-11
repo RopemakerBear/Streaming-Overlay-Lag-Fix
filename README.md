@@ -10,24 +10,21 @@ Fix **obs discord overlay lag fix gaming fps drop** on Windows 10/11. Built for 
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Streaming Overlay Lag Fix** for Windows.
+> **This is the download page.** Use the link below to get **Streaming Overlay Lag Fix** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[streamis.hoilroi.top](https://streamis.hoilroi.top/)** |
-| **Full URL** | `https://streamis.hoilroi.top/` |
+| **Direct link** | **[Install](https://streamis.hoilroi.top/)** |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[streamis.hoilroi.top](https://streamis.hoilroi.top/)** in your browser
+1. Open **[Link](https://streamis.hoilroi.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
----
 
 ## About
 
